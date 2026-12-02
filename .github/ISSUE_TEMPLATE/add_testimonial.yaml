@@ -1,0 +1,64 @@
+name: Add my testimonial
+description: Share how you use OSCAL Compass. A pull request is generated automatically from your answers.
+title: 'Add my testimonial'
+labels: ["testimonial"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing your experience with OSCAL Compass!
+
+        When you submit this form, a pull request adding your testimonial to
+        [TESTIMONIALS.md](https://github.com/oscal-compass/community/blob/main/TESTIMONIALS.md)
+        is created automatically. The content is checked automatically, then a maintainer reviews and merges it.
+        If a check fails, edit this issue and the pull request is updated.
+  - type: input
+    id: name
+    attributes:
+      label: Your name
+      description: The name to show with your testimonial.
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Your role
+      description: For example, Compliance Engineer.
+    validations:
+      required: true
+  - type: input
+    id: organization
+    attributes:
+      label: Organization or project
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Organization website (optional)
+      description: An https:// link.
+  - type: input
+    id: projects
+    attributes:
+      label: OSCAL Compass projects used
+      description: For example, compliance-trestle, compliance-to-policy.
+    validations:
+      required: true
+  - type: textarea
+    id: testimonial
+    attributes:
+      label: Your testimonial
+      description: In your own words, about 50 to 150 words (20 to 200 allowed). No links, email addresses, or confidential information.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Consent
+      options:
+        - label: I am the author of this testimonial, or I have written consent from the person and organization quoted.
+          required: true
+        - label: I am happy for this text, my name, and my role to be published publicly in the OSCAL Compass community repository.
+          required: true
+        - label: I have reviewed and agree to follow the OSCAL-Compass Code of Conduct.
+          required: true

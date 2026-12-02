@@ -1,0 +1,133 @@
+name: Testimonial issue to pull request
+on:
+  issues:
+    types:
+      - opened
+      - edited
+
+permissions: {}
+
+concurrency:
+  group: testimonial-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  create-pr:
+    name: Create or update testimonial pull request
+    if: >-
+      github.event.issue.state == 'open' &&
+            contains(github.event.issue.body, '### Your testimonial')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      statuses: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      BASE_BRANCH: ${{ github.event.repository.default_branch }}
+      EVENT_ACTION: ${{ github.event.action }}
+    steps:
+      # Always run the trusted scripts from the default branch.
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      # A closed or merged PR is a final decision: never push to it or reopen it.
+      - name: Check for an existing pull request
+        run: |
+          branch="testimonial/issue-${ISSUE_NUMBER}"
+          if info=$(gh pr view "$branch" --repo "$REPO" --json state,body 2>/dev/null); then
+            echo "PR_STATE=$(jq -r .state <<<"$info")" >> "$GITHUB_ENV"
+            prev=$(jq -r .body <<<"$info" | sed -n 's/^## Automated review: \(PASSED\|FAILED\).*/\1/p' | head -n 1)
+            echo "PREV_RESULT=${prev:-unknown}" >> "$GITHUB_ENV"
+          else
+            echo "PR_STATE=NONE" >> "$GITHUB_ENV"
+            echo "PREV_RESULT=none" >> "$GITHUB_ENV"
+          fi
+
+      - name: Explain that the pull request is already closed
+        if: env.PR_STATE == 'CLOSED' || env.PR_STATE == 'MERGED'
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --repo "$REPO" --body \
+            "The pull request for this submission is already closed, so this edit was not applied. If you would like to resubmit, please open a new issue using the **Add my testimonial** form."
+
+      - name: Render and judge testimonial
+        if: env.PR_STATE == 'NONE' || env.PR_STATE == 'OPEN'
+        run: |
+          python3 .github/scripts/testimonial.py \
+            --event "$GITHUB_EVENT_PATH" \
+            --file TESTIMONIALS.md \
+            --out-dir "$RUNNER_TEMP/testimonial"
+
+      - name: Commit to testimonial branch
+        if: env.PR_STATE == 'NONE' || env.PR_STATE == 'OPEN'
+        run: |
+          branch="testimonial/issue-${ISSUE_NUMBER}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add TESTIMONIALS.md
+          git commit -m "Add testimonial from issue #${ISSUE_NUMBER}" --signoff
+          git push --force origin "$branch"
+          echo "BRANCH=$branch" >> "$GITHUB_ENV"
+          echo "HEAD_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+
+      - name: Create or update pull request
+        if: env.PR_STATE == 'NONE' || env.PR_STATE == 'OPEN'
+        run: |
+          out="$RUNNER_TEMP/testimonial"
+          result=$(cat "$out/result.txt")
+          comment="$out/comment.md"
+          if [ "$PR_STATE" = "NONE" ]; then
+            gh label create testimonial --repo "$REPO" --color 3b82d4 \
+              --description "Testimonial submission" 2>/dev/null || true
+            url=$(gh pr create --repo "$REPO" --base "$BASE_BRANCH" --head "$BRANCH" \
+              --title "$(cat "$out/title.txt")" --body-file "$out/pr-body.md" --label testimonial)
+            if [ "$result" = "pass" ]; then
+              echo "Thank you! A pull request was created from your submission and passed the automated checks. A maintainer will review it: $url" > "$comment"
+            else
+              {
+                echo "Thank you! A pull request was created from your submission, but it did not pass the automated checks: $url"
+                echo
+                cat "$out/problems.md"
+                echo
+                echo "Please edit this issue to fix these points. The pull request updates and is re-checked automatically."
+              } > "$comment"
+            fi
+            gh issue comment "$ISSUE_NUMBER" --repo "$REPO" --body-file "$comment"
+          else
+            gh pr edit "$BRANCH" --repo "$REPO" --body-file "$out/pr-body.md"
+            # Comment only when the verdict changes.
+            if [ "$result" = "pass" ] && [ "$PREV_RESULT" != "PASSED" ]; then
+              echo "Your edit fixed the problems: the testimonial now passes the automated checks and is waiting for maintainer review." > "$comment"
+              gh issue comment "$ISSUE_NUMBER" --repo "$REPO" --body-file "$comment"
+            elif [ "$result" = "fail" ] && [ "$PREV_RESULT" != "FAILED" ]; then
+              {
+                echo "After your edit, the testimonial no longer passes the automated checks:"
+                echo
+                cat "$out/problems.md"
+                echo
+                echo "Please edit this issue to fix these points."
+              } > "$comment"
+              gh issue comment "$ISSUE_NUMBER" --repo "$REPO" --body-file "$comment"
+            fi
+          fi
+
+      # PRs created with GITHUB_TOKEN do not trigger other workflows, so the verdict
+      # is published as a commit status. Require "testimonial-judge" in branch protection.
+      - name: Publish verdict
+        if: env.PR_STATE == 'NONE' || env.PR_STATE == 'OPEN'
+        run: |
+          result=$(cat "$RUNNER_TEMP/testimonial/result.txt")
+          if [ "$result" = "pass" ]; then
+            state=success; description="Automated testimonial checks passed"
+          else
+            state=failure; description="Automated testimonial checks failed; see the pull request description"
+          fi
+          gh api "repos/${REPO}/statuses/${HEAD_SHA}" \
+            -f state="$state" -f context="testimonial-judge" -f description="$description"
