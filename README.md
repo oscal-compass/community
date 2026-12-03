@@ -51,7 +51,7 @@ Presentation [slides](presentations/oscal-compass-End-to-End-final.pdf)
 
 ## Adopters and testimonials
 
-See which organizations use OSCAL Compass in [ADOPTERS.md](ADOPTERS.md), and read what they say about it in [TESTIMONIALS.md](TESTIMONIALS.md). To share your own experience, see [how to add a testimonial](TESTIMONIALS.md#add-your-testimonial).
+See which organizations use OSCAL Compass in [ADOPTERS.md](ADOPTERS.md), and read what they say about it in [TESTIMONIALS.md](TESTIMONIALS.md). To join the list, see [how to become an adopter](ADOPTERS.md#how-to-become-an-adopter). To share your own experience, see [how to add a testimonial](TESTIMONIALS.md#add-your-testimonial).
 
 ## Community meetings and communications
 
