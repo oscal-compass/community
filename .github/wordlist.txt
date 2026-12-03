@@ -53,6 +53,7 @@ CWE
 cyber
 Cyber
 DCO
+DeGenaro
 dependabot
 Dependabot
 DevSecOps
