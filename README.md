@@ -49,6 +49,10 @@ Presentation [slides](presentations/oscal-compass-End-to-End-final.pdf)
 
 - **OSCAL Artifact Integrity (Google Summer of Code 2026)** — Signing and verifying JSON artifacts and connected OSCAL packages, including proposed GitHub Actions release workflows. [PDF](presentations/oscal-artifact-integrity-gsoc-2026.pdf) · [PowerPoint](presentations/oscal-artifact-integrity-gsoc-2026.pptx)
 
+## Adopters and testimonials
+
+See which organizations use OSCAL Compass in [ADOPTERS.md](ADOPTERS.md), and read what they say about it in [TESTIMONIALS.md](TESTIMONIALS.md). To join the list, see [how to become an adopter](ADOPTERS.md#how-to-become-an-adopter). To share your own experience, see [how to add a testimonial](TESTIMONIALS.md#add-your-testimonial).
+
 ## Community meetings and communications
 
 ### Scheduled meetings

@@ -53,6 +53,7 @@ CWE
 cyber
 Cyber
 DCO
+DeGenaro
 dependabot
 Dependabot
 DevSecOps
@@ -125,6 +126,7 @@ OpenSSF
 OWASP
 oscal
 OSCAL
+PDFs
 pluggable
 POA
 pre
@@ -142,6 +144,7 @@ reviewable
 roadmap
 Runtime
 SaaS
+SAPs
 sbomify
 SBOM
 SBOMs
