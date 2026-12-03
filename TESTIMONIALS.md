@@ -22,4 +22,4 @@ Please keep testimonials factual and focused on how OSCAL Compass is used and th
 
 > Anchored in the NIST OSCAL standard, CNCF OSCAL Compass provides the automated backbone for IBM's compliance-as-code pipeline by uniting agentic-agile-authoring for intelligent artifact generation with trestle for document lifecycle management and schema validation. This toolset enables our teams to reliably parse heterogeneous source materials—including PDFs—into validated catalogs, tailor baseline profiles, author component definitions, and generate complete System Security Plans (SSPs). Spanning downstream to System Assessment Plans (SAPs), Assessment Results, and living Plan of Action and Milestones (POA&M) documents, OSCAL Compass ensures strict standardization, automated validation, and end-to-end auditability across our systems.
 
-— Lou DeGenaro, [IBM](https://www.ibm.com)
+— Lou DeGenaro, Senior Software Engineer, [IBM](https://www.ibm.com)
