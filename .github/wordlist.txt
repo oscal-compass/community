@@ -127,6 +127,7 @@ OpenCTI
 OpenSSF
 OSCAL
 oscal
+OWASP
 pluggable
 POA
 PR's
