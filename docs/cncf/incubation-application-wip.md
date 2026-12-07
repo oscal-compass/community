@@ -55,20 +55,3 @@ Note: Complete all TODO items and verify criteria before submitting the applicat
 ## Additional Information
 
 [TODO: Add Sandbox growth metrics, KubeCon talks, or DevStats highlights.]
-Use code with caution.
-(Note: Notice your previous three files—governance-review.md, security-self-assessment.md, and tech-review.md—all passed markdownlint-cli2 on that run!)
-If you run into any spellcheck failures on the new terms in incubation-application-wip.md (such as DevStats or KubeCon), paste the error output here and I'll update your wordlist right away.
-+1
-•
-github.com
-markdownlint/doc/md041.md at v0.42.2 · DavidAnson/markdownlint · GitHub
-First line in a file should be a top-level heading Tags: headings Aliases: first-line-h1 , first-line-heading Parameters: - allow_
-•
-github.com
-markdownlint/doc/md022.md at v0.42.2 · DavidAnson/markdownlint · GitHub
-Headings should be surrounded by blank lines Tags: blank_lines , headings Aliases: blanks-around-headings Parameters: - include_fr...
-•
-github.com
-markdownlint/doc/md032.md at v0.42.2 · DavidAnson/markdownlint · GitHub
-Lists should be surrounded by blank lines Tags: blank_lines , bullet , ol , ul Aliases: blanks-around-lists Fixable: Some violatio...
-Show all
