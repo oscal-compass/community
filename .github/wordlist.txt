@@ -55,7 +55,9 @@ cyber
 DCO
 Dependabot
 dependabot
+dev
 DevSecOps
+DevStats
 DFD
 DFDs
 Discoverability
@@ -75,6 +77,7 @@ GitVote
 googlegroups
 GovOps
 gRPC
+GTR
 HITL
 hoc
 Hotfixes
@@ -93,6 +96,7 @@ IPs
 IST
 jpower
 JSON
+KubeCon
 Kubernetes
 Kyverno
 lang
@@ -130,6 +134,7 @@ oscal
 OWASP
 pluggable
 POA
+POC
 PR's
 pre
 prem
@@ -178,6 +183,8 @@ TBD
 th
 TLF
 TLP
+TOC's
+TODO
 toolset
 Trestle
 trestle
