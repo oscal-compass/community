@@ -57,7 +57,7 @@ Links to project documentation point to released versions where practical.
 
 ### Security
 
-* **Security self-assessment:** [Security self-assessment](./security-self-assessment.md).
+* **Security self-assessment:** [Security self-assessment](https://github.com/cncf/toc/blob/main/projects/oscal-compass/security-assessment/self-assessment.md).
 * **Cloud Native Security Tenets:** In summary: schema and semantic validation are always enforced on exchanged OSCAL content (secure by default); C2P Go plugins are process-isolated; Trestle blocks remote content fetches to loopback, link-local, and cloud metadata addresses; and the supply chain is covered by pinned GitHub Actions, CodeQL, OpenSSF Scorecard, and SLSA provenance. The SSRF protections and their configuration are documented in the Trestle [security documentation](https://github.com/oscal-compass/compliance-trestle/blob/v5.2.2/SECURITY.md).
 * **Security hygiene:**
   * **Practices:** DCO sign-off, pull-request-only changes, mandatory review (two approvals including a code owner for Trestle, per its [code review policy](https://github.com/oscal-compass/compliance-trestle/blob/v5.2.2/docs/code-review-policy.md)), a 96% coverage gate, SonarCloud and CodeQL scanning, fuzzing, and a [dependency policy](https://github.com/oscal-compass/compliance-trestle/blob/v5.2.2/DEPENDENCY_POLICY.md). Trestle holds an OpenSSF Best Practices badge ([project 9408](https://www.bestpractices.dev/projects/9408)).

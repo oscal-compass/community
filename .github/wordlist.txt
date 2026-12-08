@@ -50,6 +50,7 @@ Cognito
 combinatorial
 Compass
 compass
+ComplianceAsCode
 config
 CoreDNS
 CRDs
@@ -149,6 +150,7 @@ onboarding
 OPA
 OpenAI
 OpenCode
+OpenControl
 OpenCTI
 OpenSSF
 OSCAL
@@ -215,6 +217,7 @@ templating
 th
 TLF
 TLP
+TOC
 TOC's
 TODO
 toolset

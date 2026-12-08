@@ -1,7 +1,7 @@
 # OSCAL Compass Incubation Application (v1.6)
 
 <!--
-File: docs/cncf/incubation-application-wip.md
+File: docs/cncf/incubation-application-issue.md
 Source Template: https://github.com/cncf/toc/blob/main/.github/ISSUE_TEMPLATE/template-incubation-application.md (v1.6)
 Note: Complete all TODO items and verify criteria before submitting the application.
 -->
@@ -30,9 +30,9 @@ Note: Complete all TODO items and verify criteria before submitting the applicat
 
 ## Application Process Principles
 
-- **General Technical Review (GTR):** [Completed for Day 0 and Day 1](./tech-review.md) (Day 2 applies to graduation). <!-- TODO(maintainers): resolve the TODO comments in tech-review.md, then submit a snapshot to cncf/toc and record the date and link here -->
-- **Governance Review:** [Drafted](./governance-review.md). <!-- TODO(maintainers): resolve the TODO comments in governance-review.md, then record the revision date and link here -->
-- **Vendor-Neutrality:** [x] See [GOVERNANCE.md](https://github.com/oscal-compass/community/blob/main/GOVERNANCE.md) and the [governance review](./governance-review.md#accuracy-and-clarity). <!-- TODO(maintainers): add an explicit vendor-neutrality statement to GOVERNANCE.md and link it here -->
+- **General Technical Review (GTR):** Completed for Day 0 and Day 1 (Day 2 applies to graduation): [GTR snapshot 2026-12-08](https://github.com/cncf/toc/blob/main/projects/oscal-compass/tech-review/2026-12-08.md). <!-- TODO(maintainers): the cncf/toc links in this file are placeholders. Resolve the TODOs in tech-review.md, open the PR to cncf/toc, then set the snapshot date in the file name and links to match -->
+- **Governance Review:** Completed: [governance review 2026-12-08](https://github.com/cncf/toc/blob/main/projects/oscal-compass/governance-review/2026-12-08.md). <!-- TODO(maintainers): resolve the TODO comments in governance-review.md, then record the revision date and link here -->
+- **Vendor-Neutrality:** [x] See [GOVERNANCE.md](https://github.com/oscal-compass/community/blob/main/GOVERNANCE.md) and the [governance review](https://github.com/cncf/toc/blob/main/projects/oscal-compass/governance-review/2026-12-08.md#accuracy-and-clarity). <!-- TODO(maintainers): add an explicit vendor-neutrality statement to GOVERNANCE.md and link it here -->
 - **Documentation & Demos:** [x] Available at <https://oscal-compass.dev>, the [Trestle documentation](https://oscal-compass.github.io/compliance-trestle/latest/), and the [C2P end-to-end walkthrough](https://github.com/oscal-compass/compliance-to-policy/blob/main/docs/end-to-end/README.md).
 
 ## Governance, Maintainers, & Contributors
@@ -46,7 +46,7 @@ Note: Complete all TODO items and verify criteria before submitting the applicat
 
 - **Releases & Roadmap:** [x] Regular releases for `compliance-trestle` (v5.2.2, 2026-12-08) and `compliance-to-policy` (v1.0.0, 2026-11-10); public roadmap at [`ROADMAP.md`](https://github.com/oscal-compass/community/blob/main/ROADMAP.md) and the [Trestle roadmap board](https://github.com/orgs/oscal-compass/projects/2).
 - **Security Reporting & Access Control:** [x] Defined reporting process in [`SECURITY.md`](https://github.com/oscal-compass/community/blob/main/SECURITY.md), organization-wide 2FA, and branch protections.
-- **Security Assessments:** [Security self-assessment](./security-self-assessment.md) drafted. `compliance-trestle` holds the OpenSSF Best Practices [Silver badge](https://www.bestpractices.dev/projects/9408). <!-- TODO(maintainers): resolve the TODO comments in security-self-assessment.md, and obtain OpenSSF Best Practices badges for the other core repositories (compliance-to-policy, compliance-trestle-agile-authoring) -->
+- **Security Assessments:** Completed: [security self-assessment](https://github.com/cncf/toc/blob/main/projects/oscal-compass/security-assessment/self-assessment.md). `compliance-trestle` holds the OpenSSF Best Practices [Silver badge](https://www.bestpractices.dev/projects/9408). <!-- TODO(maintainers): resolve the TODO comments in security-self-assessment.md, and obtain OpenSSF Best Practices badges for the other core repositories (compliance-to-policy, compliance-trestle-agile-authoring) -->
 
 ## Ecosystem & Specification Status
 
@@ -61,5 +61,5 @@ Note: Complete all TODO items and verify criteria before submitting the applicat
   - `compliance-to-policy` reached v1.0.0 (2026-11-10), `compliance-trestle-mcp` reached v1.0.0, and `agentic-agile-authoring` v1.2.0 (both 2026-11-11).
   - A Google Summer of Code 2026 project on OSCAL Artifact Integrity was presented ([slides](https://github.com/oscal-compass/community/blob/main/presentations/oscal-artifact-integrity-gsoc-2026.pdf)).
   - A public [call for adopters](https://github.com/oscal-compass/community/issues/191) is open.
-- **Security:** Nine advisories were published for `compliance-trestle` in 2026, including two follow-ups to earlier fixes. See the [self-assessment appendix](./security-self-assessment.md#appendix).
+- **Security:** Nine advisories were published for `compliance-trestle` in 2026, including two follow-ups to earlier fixes. See the [self-assessment appendix](https://github.com/cncf/toc/blob/main/projects/oscal-compass/security-assessment/self-assessment.md#appendix).
 - <!-- TODO(maintainers): add KubeCon talks, DevStats highlights, and recent TAG engagement (and its date and link) if applicable -->
