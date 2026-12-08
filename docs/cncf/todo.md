@@ -18,7 +18,6 @@ These depend on other people or on calendar time.
 
 - [ ] **Joint security assessment with TAG Security and Compliance (Suggested).** The template suggests it and the self-assessment is still required. It takes calendar time, so decide early. If pursued, open the `joint-security-review` issue in `cncf/toc`. The self-assessment is its input.
 - [ ] **Adopter questionnaires (Required).** `ADOPTERS.md` lists 7 organizations, 4 of them without a committee member (AWS, GovTech Singapore, OWASP GovOps, sbomify). Submit 5–7 of them through the [CNCF Adopter Submission Form](https://docs.google.com/forms/d/1n1oLC6IKj5-7S_xeEjIdEjbtS9SWniuAo7IIOyLFuK8/edit), favoring those that use the project in development, test or production and whose feedback the TOC can verify. This must be done before the TOC assigns the application, and triage checks for the entry. Tracked in [community#191](https://github.com/oscal-compass/community/issues/191).
-- [ ] **OpenSSF Best Practices badge link (Required).** The template and triage ask for one "passing" badge at 100%, and Trestle's Silver badge ([project 9408](https://www.bestpractices.dev/projects/9408)) already satisfies it. Link it in the application and the self-assessment appendix. Badges for the other core repositories (`compliance-to-policy`, `compliance-to-policy-go`, `compliance-trestle-agile-authoring`) are optional. Register them only to meet the roadmap goal of Silver across repositories. (`security-self-assessment.md:153`, `incubation-application-issue.md:49`)
 
 ## 2. Decisions for the Oversight Committee
 

@@ -15,6 +15,7 @@ ARN
 ASR
 ATT
 auditability
+auditable
 Auditree
 AuthN
 AuthZ
@@ -91,6 +92,7 @@ GitOps
 GitVote
 googlegroups
 GovOps
+GovTech
 GRC
 gRPC
 GTR
@@ -110,6 +112,7 @@ interoperable
 invariants
 IPR
 IPs
+IPv
 IPv4
 IPv6
 IST
@@ -176,6 +179,8 @@ rebased
 repo
 reviewable
 roadmap
+Rollout
+rollout
 Runtime
 SaaS
 SBOM
@@ -224,6 +229,7 @@ toolset
 Trestle
 trestle
 triager
+triages
 Triaging
 triaging
 TTP

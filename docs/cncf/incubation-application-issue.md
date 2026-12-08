@@ -46,7 +46,7 @@ Note: Complete all TODO items and verify criteria before submitting the applicat
 
 - **Releases & Roadmap:** [x] Regular releases for `compliance-trestle` (v5.2.2, 2026-12-08) and `compliance-to-policy` (v1.0.0, 2026-11-10); public roadmap at [`ROADMAP.md`](https://github.com/oscal-compass/community/blob/main/ROADMAP.md) and the [Trestle roadmap board](https://github.com/orgs/oscal-compass/projects/2).
 - **Security Reporting & Access Control:** [x] Defined reporting process in [`SECURITY.md`](https://github.com/oscal-compass/community/blob/main/SECURITY.md), organization-wide 2FA, and branch protections.
-- **Security Assessments:** Completed: [security self-assessment](https://github.com/cncf/toc/blob/main/projects/oscal-compass/security-assessment/self-assessment.md). `compliance-trestle` holds the OpenSSF Best Practices [Silver badge](https://www.bestpractices.dev/projects/9408). <!-- TODO(maintainers): resolve the TODO comments in security-self-assessment.md, and obtain OpenSSF Best Practices badges for the other core repositories (compliance-to-policy, compliance-trestle-agile-authoring) -->
+- **Security Assessments:** Completed: [security self-assessment](https://github.com/cncf/toc/blob/main/projects/oscal-compass/security-assessment/self-assessment.md). `compliance-trestle` holds the OpenSSF Best Practices [Silver badge](https://www.bestpractices.dev/projects/9408). <!-- TODO(maintainers): resolve the TODO comments in security-self-assessment.md -->
 
 ## Ecosystem & Specification Status
 
