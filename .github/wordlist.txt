@@ -64,6 +64,8 @@ CWE
 Cyber
 cyber
 DCO
+DeGenaro
+dependabot
 Dependabot
 dependabot
 Deprecations
@@ -159,6 +161,7 @@ OpenSSF
 OSCAL
 oscal
 OWASP
+PDFs
 pluggable
 POA
 POC
@@ -183,6 +186,8 @@ Rollout
 rollout
 Runtime
 SaaS
+SAPs
+sbomify
 SBOM
 sbomify
 SBOMs

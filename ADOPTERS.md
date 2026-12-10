@@ -10,4 +10,11 @@ This is a list of organizations that have publicly shared their adoption:
 - [sbomify](https://github.com/sbomify/sbomify)
 - [Sunstone Secure](https://sunstonesecure.com/)
 
-If your organization is using OSCAL Compass and would like to be included in this list, please open a pull request.
+## How to Become an Adopter
+
+If your organization is using OSCAL Compass and would like to be included in this list, please open a pull request that:
+
+- Adds your organization to the list above in alphabetical order, linked to your organization's website.
+- Reflects adoption that your organization has publicly shared or is willing to share publicly.
+
+Optionally, you can also share your experience by adding a testimonial. See [TESTIMONIALS.md](TESTIMONIALS.md#add-your-testimonial).
