@@ -263,3 +263,14 @@ XXXX
 YAML
 yaml
 yml
+toc
+YYYYMMDD
+MMM
+YYYY
+acknowledgement
+subproject
+onboarded
+offboarding
+CoC
+ACL
+bestpractices
