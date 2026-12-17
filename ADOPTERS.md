@@ -9,6 +9,7 @@ This is a list of organizations that have publicly shared their adoption:
 - [Red Hat](https://www.redhat.com)
 - [sbomify](https://github.com/sbomify/sbomify)
 - [Sunstone Secure](https://sunstonesecure.com/)
+- [Venturalítica](http:///www.venturalitica.ai)
 
 ## How to Become an Adopter
 
