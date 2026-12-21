@@ -41,6 +41,7 @@ CLI
 CloudHopper
 CMMC
 CNCF
+cncf
 COA
 codebase
 codebases
