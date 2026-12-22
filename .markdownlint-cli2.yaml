@@ -13,3 +13,4 @@ ignores:
   - ".github/**"
   - "proposals/**"
   - ".trestle/**"
+  - "docs/cncf/template-*.md"
